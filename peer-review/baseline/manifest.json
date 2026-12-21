@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "scope": "SPEC-SC-6",
+  "repository": "https://github.com/seobang564-web/gongshengdao",
+  "fork": "https://github.com/linzz-123/gongshengdao",
+  "review_branch": "codex/gongshengdao-review",
+  "checked_on": "2026-12-21",
+  "baseline_commit": "1da7d031efbf069128f6910f1142f9b1835b28b3",
+  "implementation_commit": "dee4b751537abe4bd6ab87edc5816d34f4b8ca9c",
+  "target_commit": "9d0b9e69c919c35c7361c8668d79141feeed7087",
+  "target_tree": "61447fe76f2bf1131bea3a3c1a6e3b21db8a66d0",
+  "local_tag": "acceptance/reschedule-spec-sc-6-v1",
+  "review_test_commit": null,
+  "freeze_source": "reviewer_local",
+  "contract_status": "draft",
+  "joint_confirmation_ref": null,
+  "teacher_approval_ref": null,
+  "independent_run_ids": [],
+  "target_blobs": {
+    "docs/02_规约/验收规约.md": "3b8afef5d0c363039f93257d8e5a53a2bcde9e62",
+    "package-lock.json": "e22cce80b90bb92ab6b0dac068e8e6f69a149166",
+    "evidence/reschedule_confirm/spec_sc_6.json": "c6b09b74cc7f18b8777e5f1db46e287d2b1cee70",
+    "evidence/reschedule_confirm/vitest_darwin.txt": "f993ee3f7d4d46172720f650b45b25d5f9ef3aa6",
+    "evidence/reschedule_confirm/smoke_darwin.json": "c9230dea9965a60a363228664f58371e9edb58ef"
+  }
+}
