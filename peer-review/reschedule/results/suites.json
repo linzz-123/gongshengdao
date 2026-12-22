@@ -1,0 +1,61 @@
+{
+  "baseline_regression": {
+    "pass": 535,
+    "failed": 0,
+    "skipped": 0,
+    "files": {
+      "tests/db.test.ts": 17,
+      "tests/override-apply.test.ts": 23,
+      "tests/override-db.test.ts": 12,
+      "tests/schedule-db.test.ts": 13,
+      "tests/schedule-free.test.ts": 13,
+      "tests/schedule-plan.test.ts": 24,
+      "tests/schedule-property.test.ts": 201,
+      "tests/spec-tm-3.test.ts": 10,
+      "tests/timetable-db.test.ts": 22,
+      "tests/timetable-periods.test.ts": 19,
+      "tests/timetable-term.test.ts": 43,
+      "tests/timetable-weeks.test.ts": 61,
+      "tests/todo-offline.test.ts": 34,
+      "tests/todo-service.test.ts": 29,
+      "tests/todo-state.test.ts": 14
+    },
+    "exit": 0,
+    "time_seconds": 5.47
+  },
+  "target_regression": {
+    "pass": 542,
+    "failed": 0,
+    "skipped": 0,
+    "files": {
+      "tests/db.test.ts": 17,
+      "tests/override-apply.test.ts": 23,
+      "tests/override-db.test.ts": 12,
+      "tests/schedule-db.test.ts": 13,
+      "tests/schedule-free.test.ts": 13,
+      "tests/schedule-plan.test.ts": 24,
+      "tests/schedule-property.test.ts": 201,
+      "tests/spec-tm-3.test.ts": 10,
+      "tests/timetable-db.test.ts": 22,
+      "tests/timetable-periods.test.ts": 19,
+      "tests/timetable-term.test.ts": 43,
+      "tests/timetable-weeks.test.ts": 61,
+      "tests/todo-offline.test.ts": 41,
+      "tests/todo-service.test.ts": 29,
+      "tests/todo-state.test.ts": 14
+    },
+    "exit": 0,
+    "time_seconds": 5.676
+  },
+  "target_special": {
+    "pass": 29,
+    "failed": 0,
+    "skipped": 0,
+    "files": {
+      "tests/reschedule-diff.test.ts": 12,
+      "tests/reschedule-service.test.ts": 17
+    },
+    "exit": 0,
+    "time_seconds": 1.806
+  }
+}

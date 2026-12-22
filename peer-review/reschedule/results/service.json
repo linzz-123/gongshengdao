@@ -1,0 +1,440 @@
+{
+  "scope": "GSD-05 service and committed SQLite only",
+  "status": {
+    "SC6-01": "PASS",
+    "SC6-02": "PASS",
+    "SC6-03": "PASS",
+    "SC6-08": "PASS",
+    "SC6-04": "PASS",
+    "SC6-05": "PASS",
+    "SC6-06": "PASS",
+    "SC6-07": "PASS"
+  },
+  "points": {
+    "SC6-01": {
+      "A": {
+        "status": "PASS",
+        "checks": {
+          "needs_confirmation": true,
+          "original": true,
+          "cause": true,
+          "suggestion": true,
+          "buffer": true
+        }
+      }
+    },
+    "SC6-02": {
+      "A": {
+        "status": "PASS",
+        "checks": {
+          "no_commit": true,
+          "original": true,
+          "no_event": true
+        }
+      }
+    },
+    "SC6-03": {
+      "A": {
+        "status": "PASS",
+        "checks": {
+          "confirmation": true,
+          "once": true,
+          "planned": true,
+          "tasks": true
+        }
+      }
+    },
+    "SC6-08": {
+      "A": {
+        "status": "PASS",
+        "checks": {
+          "stable": true,
+          "events": true,
+          "task_state": true,
+          "risks": true,
+          "no_duplicates": true,
+          "no_table_changes": true
+        }
+      },
+      "B": {
+        "status": "PASS",
+        "checks": {
+          "stable": true,
+          "events": true,
+          "task_state": true,
+          "risks": true,
+          "no_duplicates": true,
+          "no_table_changes": true
+        }
+      },
+      "C": {
+        "status": "PASS",
+        "checks": {
+          "stable": true,
+          "events": true,
+          "task_state": true,
+          "risks": true,
+          "no_duplicates": true,
+          "no_table_changes": true
+        }
+      }
+    },
+    "SC6-04": {
+      "B": {
+        "status": "PASS",
+        "checks": {
+          "needs_confirmation": true,
+          "cause": true,
+          "old_daily": true,
+          "old_homework": true,
+          "new_daily": true,
+          "new_homework": true,
+          "moves": true
+        }
+      }
+    },
+    "SC6-05": {
+      "B": {
+        "status": "PASS",
+        "checks": {
+          "no_commit": true,
+          "confirmation": true,
+          "once": true,
+          "original": true,
+          "new_slots": true,
+          "other_days": true,
+          "tasks": true
+        }
+      }
+    },
+    "SC6-06": {
+      "C": {
+        "status": "PASS",
+        "checks": {
+          "needs_confirmation": true,
+          "original": true,
+          "no_commit": true,
+          "unplaced": true,
+          "cause": true,
+          "warning": true,
+          "shortfall": true
+        }
+      }
+    },
+    "SC6-07": {
+      "C": {
+        "status": "PASS",
+        "checks": {
+          "confirmation": true,
+          "once": true,
+          "planned": true,
+          "shortfall": true,
+          "work": true
+        }
+      }
+    }
+  },
+  "diff": {
+    "A": {
+      "T0_T1": [],
+      "T1_T2": [
+        "event",
+        "schedule_block"
+      ],
+      "T2_T3": [],
+      "before": [
+        [
+          "实验报告",
+          "2026-10-22",
+          970,
+          1030,
+          "planned",
+          0
+        ],
+        [
+          "实验报告",
+          "2026-10-22",
+          1170,
+          1230,
+          "planned",
+          0
+        ]
+      ],
+      "after": [
+        [
+          "实验报告",
+          "2026-10-22",
+          970,
+          1030,
+          "planned",
+          0
+        ],
+        [
+          "实验报告",
+          "2026-10-22",
+          1210,
+          1270,
+          "planned",
+          0
+        ]
+      ],
+      "risks": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "events": [
+        [
+          "班会",
+          "2026-10-22",
+          "19:30",
+          "20:00"
+        ]
+      ],
+      "table_columns": {
+        "course": 5,
+        "course_override": 12,
+        "course_slot": 8,
+        "daily_reduction": 3,
+        "event": 7,
+        "period_config": 3,
+        "routine": 6,
+        "schedule_block": 8,
+        "settings": 3,
+        "task": 15,
+        "term": 3
+      }
+    },
+    "B": {
+      "T0_T1": [],
+      "T1_T2": [
+        "event",
+        "schedule_block"
+      ],
+      "T2_T3": [],
+      "before": [
+        [
+          "实验报告",
+          "2026-10-22",
+          970,
+          1030,
+          "planned",
+          0
+        ],
+        [
+          "实验报告",
+          "2026-10-22",
+          1170,
+          1230,
+          "planned",
+          0
+        ],
+        [
+          "数据结构作业",
+          "2026-10-22",
+          1260,
+          1290,
+          "planned",
+          0
+        ],
+        [
+          "数据结构作业",
+          "2026-10-23",
+          490,
+          550,
+          "planned",
+          0
+        ],
+        [
+          "背单词",
+          "2026-10-22",
+          1290,
+          1315,
+          "planned",
+          0
+        ],
+        [
+          "背单词",
+          "2026-10-23",
+          430,
+          455,
+          "planned",
+          0
+        ],
+        [
+          "背单词",
+          "2026-10-24",
+          430,
+          455,
+          "planned",
+          0
+        ]
+      ],
+      "after": [
+        [
+          "实验报告",
+          "2026-10-22",
+          970,
+          1030,
+          "planned",
+          0
+        ],
+        [
+          "实验报告",
+          "2026-10-22",
+          1170,
+          1230,
+          "planned",
+          0
+        ],
+        [
+          "数据结构作业",
+          "2026-10-22",
+          1260,
+          1290,
+          "planned",
+          0
+        ],
+        [
+          "数据结构作业",
+          "2026-10-23",
+          610,
+          670,
+          "planned",
+          0
+        ],
+        [
+          "背单词",
+          "2026-10-22",
+          1290,
+          1315,
+          "planned",
+          0
+        ],
+        [
+          "背单词",
+          "2026-10-23",
+          670,
+          695,
+          "planned",
+          0
+        ],
+        [
+          "背单词",
+          "2026-10-24",
+          430,
+          455,
+          "planned",
+          0
+        ]
+      ],
+      "risks": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "events": [
+        [
+          "社团招新",
+          "2026-10-23",
+          "07:00",
+          "10:00"
+        ]
+      ],
+      "table_columns": {
+        "course": 5,
+        "course_override": 12,
+        "course_slot": 8,
+        "daily_reduction": 3,
+        "event": 7,
+        "period_config": 3,
+        "routine": 6,
+        "schedule_block": 8,
+        "settings": 3,
+        "task": 15,
+        "term": 3
+      }
+    },
+    "C": {
+      "T0_T1": [],
+      "T1_T2": [
+        "event",
+        "schedule_block"
+      ],
+      "T2_T3": [],
+      "before": [
+        [
+          "实验报告",
+          "2026-10-22",
+          970,
+          1030,
+          "planned",
+          0
+        ],
+        [
+          "实验报告",
+          "2026-10-22",
+          1170,
+          1230,
+          "planned",
+          0
+        ]
+      ],
+      "after": [
+        [
+          "实验报告",
+          "2026-10-22",
+          970,
+          1030,
+          "planned",
+          0
+        ]
+      ],
+      "risks": [
+        [],
+        [],
+        [
+          [
+            "实验报告",
+            60
+          ]
+        ],
+        [
+          [
+            "实验报告",
+            60
+          ]
+        ]
+      ],
+      "events": [
+        [
+          "运动会",
+          "2026-10-23",
+          "07:00",
+          "17:30"
+        ],
+        [
+          "晚自习",
+          "2026-10-22",
+          "19:30",
+          "23:00"
+        ]
+      ],
+      "table_columns": {
+        "course": 5,
+        "course_override": 12,
+        "course_slot": 8,
+        "daily_reduction": 3,
+        "event": 7,
+        "period_config": 3,
+        "routine": 6,
+        "schedule_block": 8,
+        "settings": 3,
+        "task": 15,
+        "term": 3
+      }
+    }
+  }
+}

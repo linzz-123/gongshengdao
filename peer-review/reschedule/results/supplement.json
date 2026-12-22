@@ -1,0 +1,141 @@
+{
+  "status": {
+    "SUP-01": "PASS",
+    "SUP-02": "PASS",
+    "SUP-03": "PASS",
+    "SUP-04": "PASS",
+    "SUP-05": "PASS",
+    "SUP-06": "PASS",
+    "SUP-07": "PASS",
+    "SUP-08": "PASS",
+    "SUP-09": "PASS",
+    "SUP-10": "PASS",
+    "SUP-11": "PASS",
+    "SUP-12": "PASS"
+  },
+  "checks": {
+    "SUP-10": {
+      "baseline_report": true,
+      "baseline_waiting": true,
+      "baseline_minutes": true,
+      "baseline_events": true,
+      "baseline_repeat": true,
+      "baseline_undo": true,
+      "baseline_skip": true,
+      "baseline_crossday": true,
+      "baseline_yesterday_preserved": true,
+      "baseline_active": true,
+      "target_report": true,
+      "target_waiting": true,
+      "target_minutes": true,
+      "target_events": true,
+      "target_repeat": true,
+      "target_undo": true,
+      "target_skip": true,
+      "target_crossday": true,
+      "target_yesterday_preserved": true,
+      "target_active": true,
+      "common": true,
+      "new_fields": true
+    },
+    "SUP-12": {
+      "versions": true,
+      "original": true,
+      "source": true,
+      "old_rows": true,
+      "blocks": true,
+      "unpinned": true,
+      "event_empty": true,
+      "reopen": true,
+      "final": true
+    },
+    "SUP-03": {
+      "03_preview": true,
+      "discard": true,
+      "unchanged": true,
+      "ui_before": true,
+      "ui_discard": true
+    },
+    "SUP-04": {
+      "04_preview": true,
+      "04_replan": true,
+      "after_edit": true,
+      "stale": true,
+      "protected": true,
+      "new_id": true,
+      "new_card": true,
+      "accepted": true
+    },
+    "SUP-05": {
+      "05_preview": true,
+      "expired": true,
+      "clock": true,
+      "protected": true,
+      "ui_before": true,
+      "ui_expired": true,
+      "ui_unchanged": true
+    },
+    "SUP-01": {
+      "01-02_preview": true,
+      "kept": true,
+      "checked": true,
+      "ui_before": true,
+      "ui_keep": true,
+      "ui_pin": true,
+      "ui_red": true
+    },
+    "SUP-02": {
+      "01-02_replan": true,
+      "preview": true,
+      "resolved": true,
+      "after": true,
+      "ui_preview": true,
+      "ui_action": true,
+      "ui_resolved": true,
+      "restart": true
+    },
+    "SUP-07": {
+      "07_preview": true,
+      "07_replan": true,
+      "started": true,
+      "kept": true,
+      "ui_before": true,
+      "ui_warning": true,
+      "ui_preserved": true
+    },
+    "SUP-08": {
+      "08a_preview": true,
+      "08a_replan": true,
+      "08a_effect": true,
+      "makeup": true,
+      "shiftA": true,
+      "08b_preview": true,
+      "08b_replan": true,
+      "08b_effect": true,
+      "restore": true,
+      "shiftB": true
+    },
+    "SUP-09": {
+      "09a_preview": true,
+      "09a_replan": true,
+      "09a_base": true,
+      "reduce": true,
+      "09b_preview": true,
+      "09b_replan": true,
+      "09b_base": true,
+      "keep": true
+    },
+    "SUP-11": {
+      "prior_run": true,
+      "different_process": true,
+      "handoff": true,
+      "reopened": true
+    },
+    "SUP-06": {
+      "auto": true,
+      "no_card": true,
+      "only_event": true,
+      "upcoming": true
+    }
+  }
+}

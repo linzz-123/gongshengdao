@@ -1,0 +1,157 @@
+{
+  "scope": "SPEC-SC-6",
+  "date": "2026-12-21",
+  "publication": "2026-12-22",
+  "status": "READY_FOR_REVIEW",
+  "baseline_commit": "1da7d031efbf069128f6910f1142f9b1835b28b3",
+  "implementation_commit": "dee4b751537abe4bd6ab87edc5816d34f4b8ca9c",
+  "target_commit": "9d0b9e69c919c35c7361c8668d79141feeed7087",
+  "contract_commit": "b0d03358d48c06c2ad1a8c02bc927baaeb5626aa",
+  "runs": {
+    "GSD04-20261221-02": "suites.json",
+    "GSD05-20261221-01": "service.json",
+    "GSD06-20261221-01": "desktop.json",
+    "GSD07-20261221-01": "supplement.json"
+  },
+  "claims": {
+    "GSD-C01": [
+      "SC6-01",
+      "SC6-04",
+      "SC6-06"
+    ],
+    "GSD-C02": [
+      "SC6-02",
+      "SC6-05",
+      "SC6-06"
+    ],
+    "GSD-C03": [
+      "SC6-03",
+      "SC6-05",
+      "SC6-07",
+      "SC6-08"
+    ]
+  },
+  "checkpoints": {
+    "SC6-01": {
+      "status": "PASS",
+      "cases": [
+        "A"
+      ],
+      "evidence": [
+        "service.json#/points/SC6-01",
+        "desktop.json#/A",
+        "A-T1.png"
+      ]
+    },
+    "SC6-02": {
+      "status": "PASS",
+      "cases": [
+        "A"
+      ],
+      "evidence": [
+        "service.json#/points/SC6-02",
+        "desktop.json#/A"
+      ]
+    },
+    "SC6-03": {
+      "status": "PASS",
+      "cases": [
+        "A"
+      ],
+      "evidence": [
+        "service.json#/points/SC6-03",
+        "desktop.json#/A"
+      ]
+    },
+    "SC6-04": {
+      "status": "PASS",
+      "cases": [
+        "B"
+      ],
+      "evidence": [
+        "service.json#/points/SC6-04",
+        "desktop.json#/B",
+        "B-T1.png"
+      ]
+    },
+    "SC6-05": {
+      "status": "PASS",
+      "cases": [
+        "B"
+      ],
+      "evidence": [
+        "service.json#/points/SC6-05",
+        "desktop.json#/B"
+      ]
+    },
+    "SC6-06": {
+      "status": "PASS",
+      "cases": [
+        "C"
+      ],
+      "evidence": [
+        "service.json#/points/SC6-06",
+        "desktop.json#/C"
+      ]
+    },
+    "SC6-07": {
+      "status": "PASS",
+      "cases": [
+        "C"
+      ],
+      "evidence": [
+        "service.json#/points/SC6-07",
+        "desktop.json#/C",
+        "C-T2.png"
+      ]
+    },
+    "SC6-08": {
+      "status": "PASS",
+      "cases": [
+        "A",
+        "B",
+        "C"
+      ],
+      "evidence": [
+        "service.json#/points/SC6-08",
+        "desktop.json#/A",
+        "desktop.json#/B",
+        "desktop.json#/C"
+      ]
+    }
+  },
+  "supplement": {
+    "source": "supplement.json",
+    "reused": {
+      "SUP-11": "GSD06-20261221-01 A"
+    },
+    "results": {
+      "SUP-01": "PASS",
+      "SUP-02": "PASS",
+      "SUP-03": "PASS",
+      "SUP-04": "PASS",
+      "SUP-05": "PASS",
+      "SUP-06": "PASS",
+      "SUP-07": "PASS",
+      "SUP-08": "PASS",
+      "SUP-09": "PASS",
+      "SUP-10": "PASS",
+      "SUP-11": "PASS",
+      "SUP-12": "PASS"
+    }
+  },
+  "hash_format": "SHA-256, LF for text, original bytes for PNG",
+  "files": {
+    "report.md": "36656e60b5a57d1c1e2f0bb8cfcb4458b669b35a610070664f1a0a37443fb413",
+    "replay.py": "6c538849dec771885cbbd957672c85d6fb132aa4c3d5fc79d87cde9e64562be9",
+    "judge.py": "0156b73115d625ca1361fe92e1c5b3ca2a785a481b1d4d87ad201833fedcd160",
+    "gsd05.test.ts": "740e0e508588e2df68ecbb2827c837e7bdf8f5f64ecd70dd7f50f7576ccfe7db",
+    "service.json": "d244954b8eb8a74013e446c714cc32f7d5fe9f7aaba087a5013ae890e0f4d536",
+    "desktop.json": "e4564eea34db6a7adfed0774fd36c2ecc0ee09a9b1645c6961bf4010bfbc35e2",
+    "supplement.json": "6397229cab01957fa8d3720ba99addf6e30487ba8399eb56e74dbb7e57d1d606",
+    "suites.json": "2e28e67044f93e820f40b2e7f6d6bc10e24bda1cdb202d8aacca68b77cfebd93",
+    "A-T1.png": "a5b1c124002a68458a749899e710bb1826a27c15acfe9081d0b1f3ee057a78aa",
+    "B-T1.png": "eca48de4511917774bb965645b6a53146854e1916fb0d94a8f867831c7f8931d",
+    "C-T2.png": "3fd619e610bb501c3afb71f8cbe379e09dafd8c577afbded2a16aeade725764e"
+  }
+}
