@@ -1,4 +1,8 @@
-# 共生岛 · 待办重排专项验收
+# 共生岛 · 伙伴验收
+
+[整体互评报告与评分明细](overall/README.md) · [整体复跑指南](overall/replay.md)
+
+## 待办重排专项验收
 
 [阅读报告](reschedule/results/report.md) · [逐项证据](reschedule/results/evidence-index.json) · [复跑服务层测试](reschedule/results/report.md#复跑方法)
 

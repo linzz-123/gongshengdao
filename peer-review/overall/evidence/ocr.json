@@ -1,0 +1,65 @@
+{
+  "target": "ee65919f07dcbbb4cd9872fa33b75d48f11a5da5",
+  "generator": "services/ocr/tools/make_synthetic.py",
+  "seed": 2026,
+  "count": 24,
+  "probe": [
+    {
+      "folder": "plain",
+      "labels": 24,
+      "images": 24,
+      "missing": [],
+      "label_hash": "3c60221194060bb64b064440fa26e6cc8928b5861675bc555db28c24fb640134",
+      "jpg_probe": true
+    },
+    {
+      "folder": "中文",
+      "labels": 24,
+      "images": 18,
+      "missing": [
+        "p01",
+        "p02",
+        "p03",
+        "p04",
+        "p05",
+        "p06"
+      ],
+      "label_hash": "3c60221194060bb64b064440fa26e6cc8928b5861675bc555db28c24fb640134",
+      "jpg_probe": false
+    }
+  ],
+  "probe_exit": 1,
+  "command": "npm run evidence:import",
+  "command_exit": 0,
+  "synthetic": {
+    "images": 18,
+    "sameTwice": 18
+  },
+  "real": "还没有真实测试集",
+  "ascii_total": {
+    "images": 24,
+    "courses": 556,
+    "accuracy": 0.9622,
+    "byField": {
+      "name": 534,
+      "teacher": 532,
+      "weeksText": 539,
+      "room": 535
+    },
+    "extra": 3,
+    "avgMs": 6314
+  },
+  "unicode_total": {
+    "images": 18,
+    "courses": 396,
+    "accuracy": 0.976,
+    "byField": {
+      "name": 385,
+      "teacher": 385,
+      "weeksText": 389,
+      "room": 387
+    },
+    "extra": 1,
+    "avgMs": 5020
+  }
+}

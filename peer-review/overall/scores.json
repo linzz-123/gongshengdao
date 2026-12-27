@@ -1,0 +1,179 @@
+{
+  "target": "ee65919f07dcbbb4cd9872fa33b75d48f11a5da5",
+  "contract": "25b7c5ce7e97",
+  "total": 90,
+  "possible": 100,
+  "items": [
+    {
+      "id": "F01",
+      "criterion": "在合成课表上创建待办、排进空闲、勾选并回读状态",
+      "points": 8,
+      "earned": 8,
+      "status": "PASS",
+      "basis": "第 8 周周四 15:58 录入 120 分钟实验报告，生成 16:10 和 19:30 两段。勾选及进度反馈后，21:41 回读剩余 0 分钟，状态 done。",
+      "evidence": "evidence/verification.json"
+    },
+    {
+      "id": "F02",
+      "criterion": "任务生成可查看的时段、进度或完成状态，并有可导出的验收记录",
+      "points": 7,
+      "earned": 7,
+      "status": "PASS",
+      "basis": "回读时段、剩余分钟和完成状态。release.test.ts 的验收记录导出、数据范围和识别服务出错后继续写入均通过。",
+      "evidence": "evidence/verification.json"
+    },
+    {
+      "id": "F03",
+      "criterion": "课表支持周次解析、调课与撤销，导入低置信度内容提示核对",
+      "points": 5,
+      "earned": 5,
+      "status": "PASS",
+      "basis": "周次解析、调课和撤销通过。低置信度、无效周次与重叠各两项，共六条进入核对。24 张合成图在英文临时路径下均进入核对。",
+      "evidence": "evidence/verification.json"
+    },
+    {
+      "id": "F04",
+      "criterion": "聊天工具涉及日程写入时先确认，模型都不可用时返回离线提示，日程可用",
+      "points": 5,
+      "earned": 0,
+      "status": "FAIL",
+      "basis": "M3B-01。冲突班会会先确认，但新增高数作业和无冲突社团例会在收到结果卡前已写入。两家模型都不可用时提示离线，仍能保存任务并勾选。",
+      "evidence": "evidence/verification.json"
+    },
+    {
+      "id": "R01",
+      "criterion": "相同输入重排一致，结果避开固定占用并保持任务时长约束",
+      "points": 7,
+      "earned": 7,
+      "status": "PASS",
+      "basis": "200 组固定种子全部通过。重跑差异、打乱顺序差异、重叠、分段规则违反均为 0。79 项未完成作业全部提示风险。",
+      "evidence": "evidence/verification.json"
+    },
+    {
+      "id": "R02",
+      "criterion": "非法周次和时段被拒绝，时间不足报告风险而不超排",
+      "points": 5,
+      "earned": 5,
+      "status": "PASS",
+      "basis": "超出第 20 周和结束早于开始等输入被拒绝。晚自习占用后实验报告仍缺 60 分钟，未超排。",
+      "evidence": "evidence/verification.json"
+    },
+    {
+      "id": "R03",
+      "criterion": "已确认日程写入本地库，关闭后重新打开仍保留",
+      "points": 4,
+      "earned": 4,
+      "status": "PASS",
+      "basis": "三例均关闭并重新打开 SQLite，同版迁移后 17 张表的业务列和行与关闭前相同。范围为数据库重开。",
+      "evidence": "evidence/sc6.json"
+    },
+    {
+      "id": "R04",
+      "criterion": "重排方案过期或前提变化时不直接提交旧方案，可重新生成",
+      "points": 4,
+      "earned": 4,
+      "status": "PASS",
+      "basis": "18:00 出方案到 19:01 再确认返回 expired。把报告改成 150 分钟后，旧建议返回 stale 和新方案，确认新方案后才生效。",
+      "evidence": "evidence/verification.json"
+    },
+    {
+      "id": "C01",
+      "criterion": "班会、次日招新、时间不足三例产生可解释的调整建议，确认生效且风险可辨",
+      "points": 7,
+      "earned": 7,
+      "status": "PASS",
+      "basis": "班会后报告改至 20:10。招新后作业第二段 10:10、背单词 11:10 开始。晚自习挤占后卡片显示缺 1 小时，写入后风险一致。",
+      "evidence": "evidence/sc6.json"
+    },
+    {
+      "id": "C02",
+      "criterion": "建议阶段业务表保持不变，放弃不产生持久改动",
+      "points": 5,
+      "earned": 5,
+      "status": "PASS",
+      "basis": "三例建议前后用独立只读连接核对 17 张表，差异为空。确认时只改活动与时间块两表。放弃方案后不写入，原方案失效。",
+      "evidence": "evidence/sc6.json"
+    },
+    {
+      "id": "C03",
+      "criterion": "原有调课、待办和重复排程在新版本保持旧版公开样例行为",
+      "points": 8,
+      "earned": 8,
+      "status": "PASS",
+      "basis": "旧版 8 个文件内的 361 项用例都能按文件名、完整名称和状态在新版对应。三例的时段、风险及活动一致，重排前后无表变化。",
+      "evidence": "evidence/sc6.json"
+    },
+    {
+      "id": "E01",
+      "criterion": "共享排程逻辑独立于窗口和持久层，渲染侧通过预加载接口访问业务",
+      "points": 5,
+      "earned": 5,
+      "status": "PASS",
+      "basis": "共享排程模块的导入中未见窗口或主进程存储依赖。渲染页经 window.gsd.invoke 和预加载层转发。两个 TypeScript 项目的类型检查通过。",
+      "evidence": "evidence/verification.json"
+    },
+    {
+      "id": "E02",
+      "criterion": "模型不可用或导入服务失败时错误能定位并传递给调用方",
+      "points": 5,
+      "earned": 5,
+      "status": "PASS",
+      "basis": "模拟主服务返回 500 时切换备用服务。双方都失败时返回 unreachable，可区分服务不可用和日程处理失败。",
+      "evidence": "evidence/verification.json"
+    },
+    {
+      "id": "T01",
+      "criterion": "伙伴测试包含正常、无效、取消和过期，覆盖重排变更及原流程",
+      "points": 5,
+      "earned": 5,
+      "status": "PASS",
+      "basis": "测试覆盖新建、无效输入、放弃、过期、变更后再确认与跨午夜。旧流程用例保留，另有原始三例对照。",
+      "evidence": "evidence/verification.json"
+    },
+    {
+      "id": "T02",
+      "criterion": "按公开开发环境说明能复跑测试并从验收表定位关键证据",
+      "points": 5,
+      "earned": 0,
+      "status": "FAIL",
+      "basis": "M3B-02。相同种子产生 24 份真值。含中文的临时目录丢失全部 6 张拍照样本，测试仍报通过。只在本项记录漏测。",
+      "evidence": "evidence/ocr.json"
+    },
+    {
+      "id": "U01",
+      "criterion": "重排卡可区分原安排、临时活动、建议，确认或风险有明确反馈",
+      "points": 5,
+      "earned": 5,
+      "status": "PASS",
+      "basis": "重排组件分别绑定原安排、新活动与建议，并显示风险说明。时间不足时卡片和确认后的风险均提示 60 分钟缺口。核查覆盖视图绑定与服务实值。",
+      "evidence": "evidence/sc6.json"
+    },
+    {
+      "id": "U02",
+      "criterion": "课表导入核对能定位可疑项、说明问题并提供修正入口",
+      "points": 5,
+      "earned": 5,
+      "status": "PASS",
+      "basis": "核对页可定位下一个待处理项并显示原因。6 条问题全部处理前禁用保存，修正后待处理数降至 0 并可保存。",
+      "evidence": "evidence/verification.json"
+    },
+    {
+      "id": "D01",
+      "criterion": "面向 Windows 11 24H2 的构建安装说明及首次启动步骤可由同版材料验证",
+      "points": 3,
+      "earned": 3,
+      "status": "PASS",
+      "basis": "采纳 1754 包的安装记录、19 项启动检查及后续修复版的解压运行记录。评分范围详见下文。",
+      "evidence": "evidence/verification.json"
+    },
+    {
+      "id": "D02",
+      "criterion": "交付说明对照同版清单可定位产品版本、依赖、范围和限制",
+      "points": 2,
+      "earned": 2,
+      "status": "PASS",
+      "basis": "包清单为 0.1.0，安装记录同名。构建说明注明 Node 24、Python 3.13、未签名及视频另配。ADR-011 将桌面验收范围限定到 Windows 11 24H2。",
+      "evidence": "evidence/verification.json"
+    }
+  ]
+}

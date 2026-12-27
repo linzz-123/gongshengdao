@@ -1,0 +1,371 @@
+{
+  "target": "ee65919f07dcbbb4cd9872fa33b75d48f11a5da5",
+  "base": "9d0b9e69c919c35c7361c8668d79141feeed7087",
+  "test_origin": "65aa96fa0406cb8eac9052e07b955f19479de185",
+  "environment": {
+    "Node": "24.17.0",
+    "npm": "11.13.0",
+    "Windows": "10.0.26300"
+  },
+  "lock_sha256": "142292f17761b61a941f22ded6cc24c41c82d982eb5e45c127bcfe47b6f2935c",
+  "app_tree": "9235cdfe620cd7eb4bde1f44457e82dffd8e3d8e",
+  "test_tree": "ee628657ee7f0c4e9dc7371ffd2c42b1ed7b7748",
+  "typecheck": 0,
+  "suite": {
+    "suites": 62,
+    "command": "npm test -- --maxWorkers=3 --reporter=json",
+    "passed": 1192,
+    "failed": 0,
+    "skipped": 4
+  },
+  "by_file": {
+    "appearance.test.ts": {
+      "passed": 8
+    },
+    "chat-context.test.ts": {
+      "passed": 8
+    },
+    "chat-parse.test.ts": {
+      "passed": 51
+    },
+    "chat-service.test.ts": {
+      "passed": 9
+    },
+    "chat-spec.test.ts": {
+      "passed": 4
+    },
+    "chat-tools-service.test.ts": {
+      "passed": 12
+    },
+    "chat-tools-spec.test.ts": {
+      "passed": 6
+    },
+    "chat-tools.test.ts": {
+      "passed": 26
+    },
+    "dayflow-flow.test.ts": {
+      "passed": 19
+    },
+    "dayflow-service.test.ts": {
+      "passed": 4
+    },
+    "dayflow-state.test.ts": {
+      "passed": 7
+    },
+    "db.test.ts": {
+      "passed": 17
+    },
+    "desktop-bubble.test.ts": {
+      "passed": 3
+    },
+    "desktop-destroy.test.ts": {
+      "passed": 3
+    },
+    "desktop-embed.test.ts": {
+      "passed": 8
+    },
+    "desktop-logic.test.ts": {
+      "passed": 36
+    },
+    "events.test.ts": {
+      "passed": 20
+    },
+    "import-accuracy.test.ts": {
+      "skipped": 2
+    },
+    "import-db.test.ts": {
+      "passed": 5
+    },
+    "import-fields.test.ts": {
+      "passed": 63
+    },
+    "import-parse.test.ts": {
+      "passed": 17
+    },
+    "import-python.test.ts": {
+      "passed": 7
+    },
+    "import-review.test.ts": {
+      "passed": 13
+    },
+    "import-service.test.ts": {
+      "passed": 10
+    },
+    "import-vlm.test.ts": {
+      "passed": 6
+    },
+    "llm-client.test.ts": {
+      "passed": 15
+    },
+    "llm-keys.test.ts": {
+      "passed": 13
+    },
+    "llm-latency.test.ts": {
+      "passed": 3
+    },
+    "llm-sse.test.ts": {
+      "passed": 6
+    },
+    "logger.test.ts": {
+      "passed": 11
+    },
+    "memory-logic.test.ts": {
+      "passed": 13
+    },
+    "memory-service.test.ts": {
+      "passed": 8
+    },
+    "memory-spec.test.ts": {
+      "passed": 2,
+      "skipped": 2
+    },
+    "model-address.test.ts": {
+      "passed": 11
+    },
+    "netlog-analyze.test.ts": {
+      "passed": 4
+    },
+    "ocr-bridge.test.ts": {
+      "passed": 12
+    },
+    "override-apply.test.ts": {
+      "passed": 23
+    },
+    "override-db.test.ts": {
+      "passed": 12
+    },
+    "own-page.test.ts": {
+      "passed": 38
+    },
+    "persona.test.ts": {
+      "passed": 4
+    },
+    "player-logic.test.ts": {
+      "passed": 32
+    },
+    "player-service.test.ts": {
+      "passed": 14
+    },
+    "proactive.test.ts": {
+      "passed": 9
+    },
+    "quit.test.ts": {
+      "passed": 6
+    },
+    "release.test.ts": {
+      "passed": 6
+    },
+    "reminders-rules.test.ts": {
+      "passed": 25
+    },
+    "reminders-service.test.ts": {
+      "passed": 22
+    },
+    "reschedule-diff.test.ts": {
+      "passed": 12
+    },
+    "reschedule-service.test.ts": {
+      "passed": 24
+    },
+    "schedule-db.test.ts": {
+      "passed": 13
+    },
+    "schedule-free.test.ts": {
+      "passed": 13
+    },
+    "schedule-plan.test.ts": {
+      "passed": 24
+    },
+    "schedule-property.test.ts": {
+      "passed": 201
+    },
+    "spec-tm-3.test.ts": {
+      "passed": 10
+    },
+    "sync-loop.test.ts": {
+      "passed": 10
+    },
+    "timetable-db.test.ts": {
+      "passed": 22
+    },
+    "timetable-periods.test.ts": {
+      "passed": 19
+    },
+    "timetable-term.test.ts": {
+      "passed": 43
+    },
+    "timetable-weeks.test.ts": {
+      "passed": 61
+    },
+    "todo-offline.test.ts": {
+      "passed": 44
+    },
+    "todo-service.test.ts": {
+      "passed": 31
+    },
+    "todo-state.test.ts": {
+      "passed": 14
+    }
+  },
+  "baseline": {
+    "base_passed": 361,
+    "same_name_and_result": 361,
+    "check": "按测试文件名、完整名称、状态及重复次数比对"
+  },
+  "offline_steps": [
+    "查看今天的课",
+    "录入作业并自动排程",
+    "看待办卡",
+    "勾第 1 段（扣时）",
+    "勾第 2 段（问写完了吗）",
+    "写完了",
+    "任务列表",
+    "改作息并重排"
+  ],
+  "offline_network_calls": 0,
+  "todo_result": {
+    "at": "2026-10-22 21:41",
+    "action": "回答「写完了」",
+    "today": [
+      "16:10–17:10 实验报告 1/3 done done",
+      "19:30–20:30 实验报告 2/3 done done",
+      "20:50–21:20 实验报告 3/3 done done"
+    ],
+    "remainingMin": 0,
+    "status": "done",
+    "events": []
+  },
+  "weeks": {
+    "total": 45,
+    "passed": 45
+  },
+  "review_initial": {
+    "pending": 6,
+    "canSave": false,
+    "blockers": [
+      "还有 6 条标黄的没确认或修改"
+    ]
+  },
+  "review_end": {
+    "step": "重叠 2：改成双周",
+    "pending": 0,
+    "canSave": true
+  },
+  "schedule": {
+    "groups": 200,
+    "passedGroups": 200,
+    "newBlocks": 2626,
+    "keptBlocks": 289,
+    "overlaps": 0,
+    "rerunDiffs": 0,
+    "shuffleDiffs": 0,
+    "segmentRuleViolations": 0,
+    "otherViolations": 0,
+    "unfinishedHomework": 79,
+    "unfinishedWithRisk": 79,
+    "riskCoverage": "79/79",
+    "risks": 175,
+    "unplacedEntries": 666,
+    "dailySuggestions": 91
+  },
+  "supplement": {
+    "synthetic": {
+      "passed": 1,
+      "covered_skips": [
+        [
+          "import-accuracy.test.ts",
+          "准确率与验收统计（npm run evidence:import） 合成集 24 张"
+        ]
+      ]
+    },
+    "control": {
+      "passed": 1,
+      "covered_skips": [
+        [
+          "import-accuracy.test.ts",
+          "准确率与验收统计（npm run evidence:import） 合成集 24 张"
+        ]
+      ]
+    },
+    "memory": {
+      "passed": 4,
+      "covered_skips": [
+        [
+          "memory-spec.test.ts",
+          "SPEC-AI-3 本机假接口 + 识别服务里的真 bge-small-zh：同样通过"
+        ],
+        [
+          "memory-spec.test.ts",
+          "合并阈值标定（真 bge-small-zh） 同一件事的说法 ≥ 阈值的多、不同的事 < 阈值；检索命中率"
+        ]
+      ]
+    }
+  },
+  "mock_fallback": [
+    {
+      "case": "主模型不响应",
+      "switched": true,
+      "offline": null,
+      "switchAfterMs": 10016,
+      "replyModel": "qwen-plus"
+    },
+    {
+      "case": "主模型出错 500",
+      "switched": true,
+      "offline": null,
+      "switchAfterMs": 24,
+      "replyModel": "qwen-plus"
+    },
+    {
+      "case": "两家都出错",
+      "switched": false,
+      "offline": "unreachable",
+      "switchAfterMs": 25,
+      "replyModel": null
+    }
+  ],
+  "schedule_while_offline": {
+    "todayCourses": 3,
+    "taskSaved": true,
+    "blockChecked": true
+  },
+  "chat_tests": [
+    [
+      "chat-tools.test.ts",
+      "add_task：不能编耗时，截止要晚于现在（SPEC-SC-5） 执行：存任务、重排、出结果卡片（排在哪）、通知页面；同名的不重复加",
+      "passed"
+    ],
+    [
+      "chat-tools.test.ts",
+      "add_event：不冲突直接生效，冲突出待确认卡片 不冲突：直接加上、结果卡片；撤销删掉活动",
+      "passed"
+    ],
+    [
+      "chat-tools.test.ts",
+      "add_event：不冲突直接生效，冲突出待确认卡片 冲突：只出卡片，确认前库不变；确认调整后才写，通知页面",
+      "passed"
+    ]
+  ],
+  "archive_checks": {
+    "package": {
+      "file": "gongshengdao-setup-0.1.0-x64-20261216-1754.exe",
+      "bytes": 262895516,
+      "sha256": "E2A83C49DC02375A027A34317CDEF23689BEA97078B26C7A368CAC0751FBEFCA",
+      "native": "koffi.node"
+    },
+    "installation": {
+      "exit": 0,
+      "desktopLink": true,
+      "startMenuLink": true,
+      "matchesBuild": true,
+      "asarMatches": true
+    },
+    "smoke": {
+      "at": "2026-12-16T08:59:34.688Z",
+      "ok": true,
+      "platform": "win32 x64",
+      "app": "0.1.0"
+    },
+    "passed": 19
+  }
+}
